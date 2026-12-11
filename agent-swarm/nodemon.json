@@ -1,0 +1,15 @@
+{
+  "watch": [
+    "server"
+  ],
+  "ext": "js",
+  "ignore": [
+    "*.json",
+    "*.xlsx",
+    "*.md",
+    "server/*.json",
+    "server/data/*",
+    "**/scratch/*",
+    "**/.system_generated/*"
+  ]
+}

@@ -1,0 +1,4065 @@
+{
+  "cacheVersion": "3.0.0",
+  "schemaVersion": "v1.2",
+  "cities": {
+    "ahmedabad": {
+      "cityName": "Ahmedabad",
+      "creationTimestamp": "2026-10-28T05:29:27.347Z",
+      "expiryTimestamp": "2026-11-04T05:29:27.347Z",
+      "source": "ComprehensiveLocalitySynthesis",
+      "localitiesCount": 92,
+      "localities": [
+        {
+          "name": "Satellite",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bodakdev",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "SG Highway",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Prahlad Nagar",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vastrapur",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Navrangpura",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "C.G. Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ashram Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Maninagar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bopal",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "South Bopal",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Thaltej",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gota",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chandkheda",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Motera",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sabarmati",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Naranpura",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Paldi",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ellis Bridge",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ambawadi",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Usmanpura",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Shahibaug",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ghatlodiya",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sola",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Memnagar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Nikol",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Naroda",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Odhav",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vatva GIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Narol",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Isanpur",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ghodasar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ranip",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vejalpur",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jodhpur Village",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Makarba",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sanand Road",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Science City Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sindhu Bhavan Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Shilaj",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Shela",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chandlodia",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dani Limda",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jamalpur",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kalupur",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Astodia",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Saraspur",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Rakhial",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gomtipur",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Amraiwadi",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gurukul Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gulbai Tekra",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Changodar GIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kathwada GIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Naroda GIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "New Ranip",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Lambha",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Aslali",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bapunagar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kankaria",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gates of Ahmedabad",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Navarangpura",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gandhinagar Municipal Corporation",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Rath Yatra",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dariyapur",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chowk",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Aliabad, Hunza",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Daily News and Analysis",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Shastri Nagar",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "2002 Gujarat violence",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mahasamund",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Khokhra",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bhubaneswar Bus Rapid Transit System",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Palghar railway station",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bengaluru Urban district",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bhankrota",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jignesh Mevani",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Yesvantpur Junction railway station",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vallabhbhai Patel",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bombay Presidency",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Salil Shetty",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bori Bunder railway station",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gujarat Sultanate",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Damaji Rao Gaekwad",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chittorgarh",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kai Po Che!",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ahmed Shah's Mosque",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Agra",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Surat",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vithal V. Kamat",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vyanktesh Vishnu Dravid",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kochi Water Metro",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    "new york city": {
+      "cityName": "New York City",
+      "creationTimestamp": "2026-10-28T05:29:35.784Z",
+      "expiryTimestamp": "2026-11-04T05:29:35.784Z",
+      "source": "ComprehensiveLocalitySynthesis",
+      "localitiesCount": 55,
+      "localities": [
+        {
+          "name": "Midtown Manhattan",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Lower Manhattan",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Financial District",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Upper East Side",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Upper West Side",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "SoHo",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Tribeca",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chelsea",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Greenwich Village",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Flatiron District",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "East Village",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "West Village",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Hell's Kitchen",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Harlem",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "DUMBO Brooklyn",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Williamsburg Brooklyn",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Brooklyn Heights",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bushwick Brooklyn",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Greenpoint Brooklyn",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Park Slope Brooklyn",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Crown Heights Brooklyn",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bedford-Stuyvesant",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Astoria Queens",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Long Island City",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Flushing Queens",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sunnyside Queens",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Forest Hills Queens",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jamaica Queens",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Riverdale Bronx",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "South Bronx",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Pelham Bay Bronx",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "St. George Staten Island",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Diamond District",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Fifth Avenue",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Madison Avenue",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Garment District",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Meatpacking District",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bowery",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chinatown Manhattan",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Little Italy",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gramercy Park",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Murray Hill",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Hudson Yards",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morningside Heights",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Washington Heights",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bay Ridge Brooklyn",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Coney Island",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sunset Park Brooklyn",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Red Hook Brooklyn",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Cobble Hill Brooklyn",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Boerum Hill Brooklyn",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Fort Greene Brooklyn",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Clinton Hill Brooklyn",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jackson Heights Queens",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bayside Queens",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    "rajkot": {
+      "cityName": "Rajkot",
+      "creationTimestamp": "2026-10-28T05:29:44.322Z",
+      "expiryTimestamp": "2026-11-04T05:29:44.322Z",
+      "source": "ComprehensiveLocalitySynthesis",
+      "localitiesCount": 50,
+      "localities": [
+        {
+          "name": "Kalawad Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Yagnik Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mavdi",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "150 Feet Ring Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Nana Mava",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Amin Marg",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "University Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bhakti Nagar",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gandhigram",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dhebar Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "GIDC Industrial Area",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kotecha Chowk",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Astron Chowk",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Raiya Road",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Madhapar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Pedak Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Tagore Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dharmendra Road",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Palace Road",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jubilee Garden",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Greenland Chowkdi",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Aji GIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Shapar-Veraval",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Metoda GIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kuwadva Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sant Kabir Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ranchhod Nagar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Popatpara",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Junction Plot",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Karanpara",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Prahlad Plot",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sadhu Vaswani Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ring Road 2",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kankot",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vajdi",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mota Mava",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ghanteshwar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ratanpar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Thorala",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Lati Plot",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bhupendra Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Malaviya Nagar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Swaminarayan Chowk",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sorathiyawadi",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mavdi Industrial Area",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Atika Industrial Area",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bhavnagar Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jamnagar Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    "surat": {
+      "cityName": "Surat",
+      "creationTimestamp": "2026-10-28T05:29:46.817Z",
+      "expiryTimestamp": "2026-11-04T05:29:46.817Z",
+      "source": "ComprehensiveLocalitySynthesis",
+      "localitiesCount": 52,
+      "localities": [
+        {
+          "name": "Varachha",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Adajan",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vesu",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Athwa",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Piplod",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Katargam",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ghod Dod Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ring Road",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Majura Gate",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Rander",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Pal",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Althan",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Citylight",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Nanpura",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Udhna",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Pandesara",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bhatar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dumas Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "VIP Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sarthana",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mota Varachha",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Amroli",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jahangirpura",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Begumpura",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chowk Bazaar",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sachin GIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Hazira",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dindoli",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Punagam",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bhestan",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Limbayat",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kamrej",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Uttran",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kosad",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Olpad Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Rustampura",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Salabatpura",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mahidharpura Diamond Market",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mini Bazaar Varachha",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gopipura",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Khatodara",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bamroli",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Godadara",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Parvat Patiya",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Magdalla",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ichhapore GIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Surat Textile Market",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Navsari Bazaar",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chauta Bazaar",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kargil Chowk",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Anuwrath Dwar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Pal-Bhatha Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    "vadodara": {
+      "cityName": "Vadodara",
+      "creationTimestamp": "2026-10-28T05:29:49.295Z",
+      "expiryTimestamp": "2026-11-04T05:29:49.295Z",
+      "source": "ComprehensiveLocalitySynthesis",
+      "localitiesCount": 40,
+      "localities": [
+        {
+          "name": "Alkapuri",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sayajigunj",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gotri",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Manjalpur",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Karelibaug",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Fatehgunj",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Akota",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vasna Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Old Padra Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Makarpura GIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Waghodia Road",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ajwa Road",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Subhanpura",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gorwa",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ellora Park",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sama-Savli Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sama",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Harni",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Nizampura",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chhani",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "New VIP Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Productivity Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Race Course Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dandia Bazaar",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mandvi",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Raopura",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Pratapnagar",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Tarsali",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Maneja",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kalali",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bill",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sevasi",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bhayli",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ranoli GIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Nandesari GIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Atladara",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Tandalja",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gorwa BIDC",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gorwa Industrial Estate",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kapurai Chowkdi",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    "mumbai": {
+      "cityName": "Mumbai",
+      "creationTimestamp": "2026-10-28T05:29:51.915Z",
+      "expiryTimestamp": "2026-11-04T05:29:51.915Z",
+      "source": "ComprehensiveLocalitySynthesis",
+      "localitiesCount": 65,
+      "localities": [
+        {
+          "name": "Nariman Point",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Colaba",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Fort",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Marine Drive",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Churchgate",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Lower Parel",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Worli",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Prabhadevi",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dadar West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dadar East",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bandra West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bandra East",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "BKC Bandra Kurla Complex",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Khar West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Santacruz West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Santacruz East",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Juhu",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vile Parle West",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vile Parle East",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Andheri West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Andheri East",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Lokhandwala Complex",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "MIDC Andheri",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "SEEPZ",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jogeshwari West",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jogeshwari East",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Goregaon West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Goregaon East",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Malad West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Malad East",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mindspace Malad",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kandivali West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kandivali East",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Borivali West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Borivali East",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dahisar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kurla West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kurla East",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ghatkopar West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ghatkopar East",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vikhroli",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kanjurmarg",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bhandup",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mulund West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mulund East",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Powai",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chembur",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sion",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Wadala",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Matunga",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mahim",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Parel",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Byculla",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Charni Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Grant Road",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Tardeo",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Malabar Hill",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Navi Mumbai Vashi",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Navi Mumbai Nerul",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Navi Mumbai Belapur",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Navi Mumbai Kharghar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Navi Mumbai Airoli",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Thane West",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ghodbunder Road Thane",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Wagle Estate Thane",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    "delhi": {
+      "cityName": "Delhi",
+      "creationTimestamp": "2026-10-28T05:29:54.402Z",
+      "expiryTimestamp": "2026-11-04T05:29:54.402Z",
+      "source": "ComprehensiveLocalitySynthesis",
+      "localitiesCount": 55,
+      "localities": [
+        {
+          "name": "Connaught Place",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Karol Bagh",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chandni Chowk",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Lajpat Nagar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "South Extension",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Hauz Khas",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Saket",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vasant Kunj",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vasant Vihar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Greater Kailash",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Nehru Place",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Okhla Industrial Area Phase 1",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Okhla Industrial Area Phase 2",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Defense Colony",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Green Park",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Malviya Nagar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chanakyapuri",
+          "type": "district",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Barakhamba Road",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Janpath",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Daryaganj",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kashmiri Gate",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Pitampura",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Rohini Sector 3",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Rohini Sector 7",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Rohini Sector 11",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Shalimar Bagh",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Model Town",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Civil Lines",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Punjabi Bagh",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Rajouri Garden",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Janakpuri",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dwarka Sector 6",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dwarka Sector 10",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dwarka Sector 12",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Tilak Nagar",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vikaspuri",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Paschim Vihar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Shahdara",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Laxmi Nagar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Preet Vihar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mayur Vihar Phase 1",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mayur Vihar Phase 2",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Anand Vihar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Patparganj Industrial Area",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Shahpur Jat",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Naraina Industrial Area",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kirti Nagar",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mayapuri Industrial Area",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Uttam Nagar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Najafgarh",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Narela Industrial Area",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bawana Industrial Area",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Badarpur",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sarita Vihar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jasola",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    "bangalore": {
+      "cityName": "Bangalore",
+      "creationTimestamp": "2026-10-28T05:29:56.930Z",
+      "expiryTimestamp": "2026-11-04T05:29:56.930Z",
+      "source": "ComprehensiveLocalitySynthesis",
+      "localitiesCount": 50,
+      "localities": [
+        {
+          "name": "MG Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Brigade Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Commercial Street",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Koramangala",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Indiranagar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Whitefield",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Electronic City Phase 1",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Electronic City Phase 2",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "HSR Layout",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "BTM Layout",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jayanagar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "JP Nagar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Banashankari",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Malleshwaram",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Rajajinagar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Basavanagudi",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Richmond Town",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Cunningham Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Lavelle Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vasanth Nagar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ulsoor",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Domlur",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "HAL Old Airport Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Marathahalli",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bellandur",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sarjapur Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Outer Ring Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mahadevapura",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "KR Puram",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Hebbal",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Yelahanka",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Manyata Tech Park",
+          "type": "business park",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "RT Nagar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sadashivanagar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Frazer Town",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kalyan Nagar",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kammanahalli",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Banaswadi",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Peenya Industrial Area",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Yeshwanthpur",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vijayanagar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Nagarbhavi",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kengeri",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bommasandra Industrial Area",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bannerghatta Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Wilson Garden",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Shivajinagar",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Chickpet",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Majestic",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Brookefield",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    "morbi": {
+      "cityName": "Morbi",
+      "creationTimestamp": "2026-10-28T05:29:59.386Z",
+      "expiryTimestamp": "2026-11-04T05:29:59.386Z",
+      "source": "ComprehensiveLocalitySynthesis",
+      "localitiesCount": 58,
+      "localities": [
+        {
+          "name": "Morbi Main Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sanala Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Trajpar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Lakhdhirpur Road",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Old Ghuntu Road",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "New Ghuntu Road",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Sardar Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ravapar Road",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Shakti Plot",
+          "type": "commercial zone",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mahendranagar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Kandla Highway",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Wankaner Highway",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ceramic Zone Phase 1",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ceramic Zone Phase 2",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Dharmendra Nagar",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Vasant Plot",
+          "type": "suburb",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "GIDC Industrial Area",
+          "type": "industrial estate",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Lati Plot Morbi",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Green Chowk",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Darbar Gadh Morbi",
+          "type": "market",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Panchasar Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bypass Ring Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Navlakhi Road",
+          "type": "major corridor",
+          "source": "CityDatabaseProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi City Center",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Downtown Commercial Core",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi North Zone",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi South Zone",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi East Zone",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi West Zone",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Central Business District",
+          "type": "business park",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Old City Market",
+          "type": "market",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi New City Commercial Hub",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Ring Road Corridor",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Inner Ring Road",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Outer Bypass Highway",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Railway Station Road",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Main Commercial Market",
+          "type": "market",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Industrial Estate Phase 1",
+          "type": "industrial estate",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Industrial Estate Phase 2",
+          "type": "industrial estate",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi GIDC Industrial Park",
+          "type": "industrial estate",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Tech & Business Park",
+          "type": "business park",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi High Street Retail Zone",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Civil Lines",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi University & College Road",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Highway Corridor",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Wholesale Market Yard",
+          "type": "market",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi VIP Road",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Airport Road",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Sector 1",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Sector 2",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Sector 3",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Sector 4",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Sector 5",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Sector 6",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Sector 7",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Sector 8",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Sector 9",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Morbi Sector 10",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    },
+    "gondal": {
+      "cityName": "Gondal",
+      "creationTimestamp": "2026-10-28T05:30:02.401Z",
+      "expiryTimestamp": "2026-11-04T05:30:02.401Z",
+      "source": "ComprehensiveLocalitySynthesis",
+      "localitiesCount": 50,
+      "localities": [
+        {
+          "name": "Punjabi Hindus",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Maiha",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Punjabi language",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jainism in Punjab",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Inayat Hussain Bhatti",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Bhattiana",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jats",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Resham",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Ismail Gulgee",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jat Sikh",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Patti",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Malwa",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Jameel Fakhri",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Mona Syedan",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Saghar Pur",
+          "type": "locality",
+          "source": "WikipediaLocalityProvider",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal City Center",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Downtown Commercial Core",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal North Zone",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal South Zone",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal East Zone",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal West Zone",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Central Business District",
+          "type": "business park",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Old City Market",
+          "type": "market",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal New City Commercial Hub",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Ring Road Corridor",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Inner Ring Road",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Outer Bypass Highway",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Railway Station Road",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Main Commercial Market",
+          "type": "market",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Industrial Estate Phase 1",
+          "type": "industrial estate",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Industrial Estate Phase 2",
+          "type": "industrial estate",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal GIDC Industrial Park",
+          "type": "industrial estate",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Tech & Business Park",
+          "type": "business park",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal High Street Retail Zone",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Civil Lines",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal University & College Road",
+          "type": "commercial zone",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Highway Corridor",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Wholesale Market Yard",
+          "type": "market",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal VIP Road",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Airport Road",
+          "type": "major corridor",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Sector 1",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Sector 2",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Sector 3",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Sector 4",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Sector 5",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Sector 6",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Sector 7",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Sector 8",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Sector 9",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        },
+        {
+          "name": "Gondal Sector 10",
+          "type": "suburb",
+          "source": "DynamicSectorGenerator",
+          "lat": null,
+          "lon": null
+        }
+      ]
+    }
+  }
+}

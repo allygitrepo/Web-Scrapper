@@ -1,0 +1,2787 @@
+{
+  "rajkot": {
+    "doctor": {
+      "yagnik road": {
+        "searches": 6,
+        "totalYield": 28,
+        "avgYield": 4.7
+      },
+      "kalawad road": {
+        "searches": 3,
+        "totalYield": 1,
+        "avgYield": 0.3
+      },
+      "university road": {
+        "searches": 3,
+        "totalYield": 3,
+        "avgYield": 1
+      },
+      "gidc industrial area": {
+        "searches": 2,
+        "totalYield": 2,
+        "avgYield": 1
+      },
+      "nana mava": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "mavdi": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      }
+    },
+    "gym": {
+      "yagnik road": {
+        "searches": 8,
+        "totalYield": 93,
+        "avgYield": 11.6
+      },
+      "kalawad road": {
+        "searches": 5,
+        "totalYield": 58,
+        "avgYield": 11.6
+      },
+      "university road": {
+        "searches": 5,
+        "totalYield": 26,
+        "avgYield": 5.2
+      },
+      "gidc industrial area": {
+        "searches": 7,
+        "totalYield": 293,
+        "avgYield": 41.9
+      },
+      "nana mava": {
+        "searches": 5,
+        "totalYield": 30,
+        "avgYield": 6
+      },
+      "mavdi": {
+        "searches": 5,
+        "totalYield": 54,
+        "avgYield": 10.8
+      },
+      "bhakti nagar": {
+        "searches": 5,
+        "totalYield": 33,
+        "avgYield": 6.6
+      },
+      "gandhigram": {
+        "searches": 5,
+        "totalYield": 21,
+        "avgYield": 4.2
+      },
+      "150 feet ring road": {
+        "searches": 5,
+        "totalYield": 51,
+        "avgYield": 10.2
+      },
+      "amin marg": {
+        "searches": 5,
+        "totalYield": 50,
+        "avgYield": 10
+      },
+      "dhebar road": {
+        "searches": 5,
+        "totalYield": 19,
+        "avgYield": 3.8
+      }
+    },
+    "fitness": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 23,
+        "avgYield": 23
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 17,
+        "avgYield": 17
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      }
+    },
+    "unisex gym": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 8,
+        "avgYield": 8
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 13,
+        "avgYield": 13
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      }
+    },
+    "clinic": {
+      "yagnik road": {
+        "searches": 3,
+        "totalYield": 55,
+        "avgYield": 18.3
+      },
+      "kalawad road": {
+        "searches": 3,
+        "totalYield": 55,
+        "avgYield": 18.3
+      },
+      "university road": {
+        "searches": 3,
+        "totalYield": 43,
+        "avgYield": 14.3
+      },
+      "gidc industrial area": {
+        "searches": 3,
+        "totalYield": 72,
+        "avgYield": 24
+      },
+      "nana mava": {
+        "searches": 3,
+        "totalYield": 47,
+        "avgYield": 15.7
+      },
+      "mavdi": {
+        "searches": 3,
+        "totalYield": 84,
+        "avgYield": 28
+      },
+      "bhakti nagar": {
+        "searches": 3,
+        "totalYield": 34,
+        "avgYield": 11.3
+      },
+      "gandhigram": {
+        "searches": 3,
+        "totalYield": 33,
+        "avgYield": 11
+      },
+      "150 feet ring road": {
+        "searches": 3,
+        "totalYield": 70,
+        "avgYield": 23.3
+      },
+      "amin marg": {
+        "searches": 2,
+        "totalYield": 44,
+        "avgYield": 22
+      },
+      "dhebar road": {
+        "searches": 2,
+        "totalYield": 39,
+        "avgYield": 19.5
+      }
+    },
+    "medical": {
+      "yagnik road": {
+        "searches": 2,
+        "totalYield": 2,
+        "avgYield": 1
+      },
+      "kalawad road": {
+        "searches": 2,
+        "totalYield": 2,
+        "avgYield": 1
+      },
+      "university road": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "gidc industrial area": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "nana mava": {
+        "searches": 2,
+        "totalYield": 83,
+        "avgYield": 41.5
+      },
+      "mavdi": {
+        "searches": 2,
+        "totalYield": 38,
+        "avgYield": 19
+      },
+      "bhakti nagar": {
+        "searches": 2,
+        "totalYield": 98,
+        "avgYield": 49
+      },
+      "gandhigram": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "150 feet ring road": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      }
+    },
+    "garage": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 42,
+        "avgYield": 42
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 84,
+        "avgYield": 84
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 40,
+        "avgYield": 40
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 45,
+        "avgYield": 45
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 23,
+        "avgYield": 23
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 61,
+        "avgYield": 61
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 41,
+        "avgYield": 41
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 12,
+        "avgYield": 12
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 17,
+        "avgYield": 17
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 22,
+        "avgYield": 22
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 20,
+        "avgYield": 20
+      }
+    },
+    "silver touch": {
+      "yagnik road": {
+        "searches": 5,
+        "totalYield": 90,
+        "avgYield": 18
+      },
+      "kalawad road": {
+        "searches": 5,
+        "totalYield": 32,
+        "avgYield": 6.4
+      },
+      "university road": {
+        "searches": 5,
+        "totalYield": 64,
+        "avgYield": 12.8
+      },
+      "gidc industrial area": {
+        "searches": 5,
+        "totalYield": 9,
+        "avgYield": 1.8
+      },
+      "nana mava": {
+        "searches": 5,
+        "totalYield": 24,
+        "avgYield": 4.8
+      },
+      "mavdi": {
+        "searches": 5,
+        "totalYield": 20,
+        "avgYield": 4
+      },
+      "bhakti nagar": {
+        "searches": 5,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "gandhigram": {
+        "searches": 5,
+        "totalYield": 5,
+        "avgYield": 1
+      },
+      "150 feet ring road": {
+        "searches": 5,
+        "totalYield": 12,
+        "avgYield": 2.4
+      },
+      "amin marg": {
+        "searches": 5,
+        "totalYield": 17,
+        "avgYield": 3.4
+      },
+      "dhebar road": {
+        "searches": 5,
+        "totalYield": 10,
+        "avgYield": 2
+      }
+    },
+    "silver touch lab": {
+      "yagnik road": {
+        "searches": 2,
+        "totalYield": 7,
+        "avgYield": 3.5
+      },
+      "kalawad road": {
+        "searches": 2,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "university road": {
+        "searches": 2,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "gidc industrial area": {
+        "searches": 2,
+        "totalYield": 37,
+        "avgYield": 18.5
+      },
+      "nana mava": {
+        "searches": 2,
+        "totalYield": 7,
+        "avgYield": 3.5
+      },
+      "mavdi": {
+        "searches": 2,
+        "totalYield": 7,
+        "avgYield": 3.5
+      },
+      "bhakti nagar": {
+        "searches": 2,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "gandhigram": {
+        "searches": 2,
+        "totalYield": 3,
+        "avgYield": 1.5
+      },
+      "150 feet ring road": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "amin marg": {
+        "searches": 2,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "dhebar road": {
+        "searches": 2,
+        "totalYield": 0,
+        "avgYield": 0
+      }
+    },
+    "touch lab": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 13,
+        "avgYield": 13
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 10,
+        "avgYield": 10
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 7,
+        "avgYield": 7
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      }
+    },
+    "furniture": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 47,
+        "avgYield": 47
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 47,
+        "avgYield": 47
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 41,
+        "avgYield": 41
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 25,
+        "avgYield": 25
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 16,
+        "avgYield": 16
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 42,
+        "avgYield": 42
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 34,
+        "avgYield": 34
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 26,
+        "avgYield": 26
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 28,
+        "avgYield": 28
+      }
+    },
+    "salon": {
+      "yagnik road": {
+        "searches": 4,
+        "totalYield": 325,
+        "avgYield": 81.3
+      },
+      "kalawad road": {
+        "searches": 4,
+        "totalYield": 196,
+        "avgYield": 49
+      },
+      "university road": {
+        "searches": 4,
+        "totalYield": 102,
+        "avgYield": 25.5
+      },
+      "gidc industrial area": {
+        "searches": 4,
+        "totalYield": 92,
+        "avgYield": 23
+      },
+      "nana mava": {
+        "searches": 4,
+        "totalYield": 211,
+        "avgYield": 52.8
+      },
+      "mavdi": {
+        "searches": 4,
+        "totalYield": 146,
+        "avgYield": 36.5
+      },
+      "bhakti nagar": {
+        "searches": 4,
+        "totalYield": 141,
+        "avgYield": 35.3
+      },
+      "gandhigram": {
+        "searches": 4,
+        "totalYield": 131,
+        "avgYield": 32.8
+      },
+      "150 feet ring road": {
+        "searches": 4,
+        "totalYield": 92,
+        "avgYield": 23
+      },
+      "amin marg": {
+        "searches": 4,
+        "totalYield": 68,
+        "avgYield": 17
+      },
+      "dhebar road": {
+        "searches": 4,
+        "totalYield": 23,
+        "avgYield": 5.8
+      }
+    },
+    "real estate": {
+      "yagnik road": {
+        "searches": 3,
+        "totalYield": 94,
+        "avgYield": 31.3
+      },
+      "kalawad road": {
+        "searches": 3,
+        "totalYield": 44,
+        "avgYield": 14.7
+      },
+      "university road": {
+        "searches": 2,
+        "totalYield": 175,
+        "avgYield": 87.5
+      },
+      "gidc industrial area": {
+        "searches": 2,
+        "totalYield": 169,
+        "avgYield": 84.5
+      },
+      "nana mava": {
+        "searches": 2,
+        "totalYield": 122,
+        "avgYield": 61
+      },
+      "mavdi": {
+        "searches": 2,
+        "totalYield": 11,
+        "avgYield": 5.5
+      },
+      "bhakti nagar": {
+        "searches": 2,
+        "totalYield": 128,
+        "avgYield": 64
+      },
+      "gandhigram": {
+        "searches": 2,
+        "totalYield": 119,
+        "avgYield": 59.5
+      },
+      "150 feet ring road": {
+        "searches": 2,
+        "totalYield": 153,
+        "avgYield": 76.5
+      },
+      "amin marg": {
+        "searches": 2,
+        "totalYield": 127,
+        "avgYield": 63.5
+      },
+      "dhebar road": {
+        "searches": 2,
+        "totalYield": 82,
+        "avgYield": 41
+      }
+    },
+    "water suppliers": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 32,
+        "avgYield": 32
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 16,
+        "avgYield": 16
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 43,
+        "avgYield": 43
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 30,
+        "avgYield": 30
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 18,
+        "avgYield": 18
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 11,
+        "avgYield": 11
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 29,
+        "avgYield": 29
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 27,
+        "avgYield": 27
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 31,
+        "avgYield": 31
+      }
+    },
+    "water supplier": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 38,
+        "avgYield": 38
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 30,
+        "avgYield": 30
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 16,
+        "avgYield": 16
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 20,
+        "avgYield": 20
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 29,
+        "avgYield": 29
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 31,
+        "avgYield": 31
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 43,
+        "avgYield": 43
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 27,
+        "avgYield": 27
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 17,
+        "avgYield": 17
+      }
+    },
+    "tiffin services": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 31,
+        "avgYield": 31
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 20,
+        "avgYield": 20
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      }
+    },
+    "drinking water service": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 35,
+        "avgYield": 35
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 12,
+        "avgYield": 12
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 8,
+        "avgYield": 8
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 13,
+        "avgYield": 13
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 27,
+        "avgYield": 27
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 41,
+        "avgYield": 41
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 15,
+        "avgYield": 15
+      }
+    },
+    "dairy suppliers": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 59,
+        "avgYield": 59
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 30,
+        "avgYield": 30
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 33,
+        "avgYield": 33
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 40,
+        "avgYield": 40
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 59,
+        "avgYield": 59
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 38,
+        "avgYield": 38
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 11,
+        "avgYield": 11
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 7,
+        "avgYield": 7
+      }
+    },
+    "newspaper vendors": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 40,
+        "avgYield": 40
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 29,
+        "avgYield": 29
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 24,
+        "avgYield": 24
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      }
+    },
+    "laundry services": {
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 35,
+        "avgYield": 35
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 14,
+        "avgYield": 14
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 25,
+        "avgYield": 25
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 10,
+        "avgYield": 10
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 10,
+        "avgYield": 10
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 26,
+        "avgYield": 26
+      }
+    },
+    "brass manufacturers": {
+      "sanskar society": {
+        "searches": 1,
+        "totalYield": 10,
+        "avgYield": 10
+      },
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "refuzee colony": {
+        "searches": 1,
+        "totalYield": 25,
+        "avgYield": 25
+      },
+      "radheshyam sarvajanik gaushala": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 36,
+        "avgYield": 36
+      },
+      "sindhi colony": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "patel chock": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "munjka": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "navagam": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "ghantakarn": {
+        "searches": 1,
+        "totalYield": 26,
+        "avgYield": 26
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "piplana": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "khorna": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "bileshwar": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "kuvadava": {
+        "searches": 1,
+        "totalYield": 13,
+        "avgYield": 13
+      },
+      "khorana": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "kagdadi": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "hadala": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "kothariya": {
+        "searches": 1,
+        "totalYield": 13,
+        "avgYield": 13
+      },
+      "vijaynagar": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      },
+      "jaliya": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "ratanpar": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "gauridad": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "gokuldham": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "dr. b r ambedkar chowk flyover": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "mahatma gandhi road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "race course circle": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "lakhaj rai road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "rajkot - morbi highway": {
+        "searches": 1,
+        "totalYield": 16,
+        "avgYield": 16
+      },
+      "anandpar road": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "nana mava main road": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "raiya road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "dr. yagnik road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "vajdi": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "bedi": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      }
+    },
+    "web agencies": {
+      "sanskar society": {
+        "searches": 2,
+        "totalYield": 161,
+        "avgYield": 80.5
+      },
+      "yagnik road": {
+        "searches": 1,
+        "totalYield": 23,
+        "avgYield": 23
+      },
+      "university road": {
+        "searches": 1,
+        "totalYield": 55,
+        "avgYield": 55
+      },
+      "refuzee colony": {
+        "searches": 1,
+        "totalYield": 40,
+        "avgYield": 40
+      },
+      "radheshyam sarvajanik gaushala": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "gidc industrial area": {
+        "searches": 1,
+        "totalYield": 19,
+        "avgYield": 19
+      },
+      "sindhi colony": {
+        "searches": 1,
+        "totalYield": 21,
+        "avgYield": 21
+      },
+      "patel chock": {
+        "searches": 1,
+        "totalYield": 40,
+        "avgYield": 40
+      },
+      "munjka": {
+        "searches": 1,
+        "totalYield": 43,
+        "avgYield": 43
+      },
+      "navagam": {
+        "searches": 1,
+        "totalYield": 13,
+        "avgYield": 13
+      },
+      "ghantakarn": {
+        "searches": 1,
+        "totalYield": 19,
+        "avgYield": 19
+      },
+      "nana mava": {
+        "searches": 1,
+        "totalYield": 29,
+        "avgYield": 29
+      },
+      "bhakti nagar": {
+        "searches": 1,
+        "totalYield": 29,
+        "avgYield": 29
+      },
+      "gandhigram": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "piplana": {
+        "searches": 1,
+        "totalYield": 18,
+        "avgYield": 18
+      },
+      "khorna": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "bileshwar": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "kuvadava": {
+        "searches": 1,
+        "totalYield": 14,
+        "avgYield": 14
+      },
+      "khorana": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "kagdadi": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "hadala": {
+        "searches": 1,
+        "totalYield": 8,
+        "avgYield": 8
+      },
+      "kothariya": {
+        "searches": 1,
+        "totalYield": 30,
+        "avgYield": 30
+      },
+      "vijaynagar": {
+        "searches": 1,
+        "totalYield": 21,
+        "avgYield": 21
+      },
+      "jaliya": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "ratanpar": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "gauridad": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "gokuldham": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "dr. b r ambedkar chowk flyover": {
+        "searches": 1,
+        "totalYield": 11,
+        "avgYield": 11
+      },
+      "mahatma gandhi road": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "race course circle": {
+        "searches": 1,
+        "totalYield": 13,
+        "avgYield": 13
+      },
+      "lakhaj rai road": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "rajkot - morbi highway": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "anandpar road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "nana mava main road": {
+        "searches": 1,
+        "totalYield": 21,
+        "avgYield": 21
+      },
+      "raiya road": {
+        "searches": 1,
+        "totalYield": 31,
+        "avgYield": 31
+      },
+      "dr. yagnik road": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "dhebar road": {
+        "searches": 1,
+        "totalYield": 10,
+        "avgYield": 10
+      },
+      "kalawad road": {
+        "searches": 1,
+        "totalYield": 23,
+        "avgYield": 23
+      },
+      "150 feet ring road": {
+        "searches": 1,
+        "totalYield": 32,
+        "avgYield": 32
+      },
+      "amin marg": {
+        "searches": 1,
+        "totalYield": 11,
+        "avgYield": 11
+      },
+      "mavdi": {
+        "searches": 1,
+        "totalYield": 25,
+        "avgYield": 25
+      },
+      "vajdi": {
+        "searches": 1,
+        "totalYield": 15,
+        "avgYield": 15
+      },
+      "bedi": {
+        "searches": 1,
+        "totalYield": 17,
+        "avgYield": 17
+      }
+    }
+  },
+  "jamnagar": {
+    "salon": {
+      "jamnagar commercial zone": {
+        "searches": 1,
+        "totalYield": 32,
+        "avgYield": 32
+      },
+      "jamnagar city center": {
+        "searches": 1,
+        "totalYield": 22,
+        "avgYield": 22
+      },
+      "jamnagar industrial park": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      }
+    },
+    "gyms": {
+      "jamnagar commercial zone": {
+        "searches": 1,
+        "totalYield": 49,
+        "avgYield": 49
+      },
+      "jamnagar city center": {
+        "searches": 1,
+        "totalYield": 11,
+        "avgYield": 11
+      },
+      "jamnagar industrial park": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      }
+    },
+    "auto garage": {
+      "theba": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "jamnagar commercial zone": {
+        "searches": 1,
+        "totalYield": 72,
+        "avgYield": 72
+      },
+      "lumbinin nagar": {
+        "searches": 1,
+        "totalYield": 55,
+        "avgYield": 55
+      },
+      "jamnagar industrial park": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      },
+      "changa village": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "kansumara": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "chela": {
+        "searches": 1,
+        "totalYield": 23,
+        "avgYield": 23
+      },
+      "naghedi": {
+        "searches": 1,
+        "totalYield": 26,
+        "avgYield": 26
+      },
+      "lakhabawal": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "dhuvav": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      },
+      "mahavir society": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "alia bada": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "bedi port": {
+        "searches": 1,
+        "totalYield": 12,
+        "avgYield": 12
+      },
+      "dodhiya": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "airforce 2 gate": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "gaduka": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "hapa": {
+        "searches": 1,
+        "totalYield": 48,
+        "avgYield": 48
+      },
+      "aerodram road": {
+        "searches": 1,
+        "totalYield": 23,
+        "avgYield": 23
+      },
+      "samana road": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "bhid bhajan road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "darbar gadh road": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "panakhan road": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "shivan road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "teenbatti road": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "hingraj chowk road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "navagam road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "momai nagar road": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "patel colony road no 3": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "vikash gruh road": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "patel colony road no 1": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "patel colony road no 2": {
+        "searches": 1,
+        "totalYield": 10,
+        "avgYield": 10
+      },
+      "jamnagar city center": {
+        "searches": 1,
+        "totalYield": 8,
+        "avgYield": 8
+      },
+      "bed": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "vasai": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "moda": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "pipli": {
+        "searches": 1,
+        "totalYield": 16,
+        "avgYield": 16
+      },
+      "dared": {
+        "searches": 1,
+        "totalYield": 29,
+        "avgYield": 29
+      },
+      "aamra": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      }
+    }
+  },
+  "ahmedabad": {
+    "gyms": {
+      "navrangpura": {
+        "searches": 4,
+        "totalYield": 96,
+        "avgYield": 24
+      },
+      "sg highway": {
+        "searches": 4,
+        "totalYield": 144,
+        "avgYield": 36
+      },
+      "ashram road": {
+        "searches": 4,
+        "totalYield": 39,
+        "avgYield": 9.8
+      },
+      "prahlad nagar": {
+        "searches": 4,
+        "totalYield": 84,
+        "avgYield": 21
+      },
+      "satellite": {
+        "searches": 4,
+        "totalYield": 18,
+        "avgYield": 4.5
+      },
+      "bodakdev": {
+        "searches": 4,
+        "totalYield": 100,
+        "avgYield": 25
+      },
+      "lavanya society": {
+        "searches": 3,
+        "totalYield": 92,
+        "avgYield": 30.7
+      },
+      "paldi": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "kankaria": {
+        "searches": 2,
+        "totalYield": 30,
+        "avgYield": 15
+      },
+      "maninagar": {
+        "searches": 2,
+        "totalYield": 48,
+        "avgYield": 24
+      },
+      "jamalpur": {
+        "searches": 2,
+        "totalYield": 36,
+        "avgYield": 18
+      },
+      "sahijpur": {
+        "searches": 3,
+        "totalYield": 93,
+        "avgYield": 31
+      },
+      "naroda": {
+        "searches": 3,
+        "totalYield": 181,
+        "avgYield": 60.3
+      },
+      "shahibaug": {
+        "searches": 2,
+        "totalYield": 19,
+        "avgYield": 9.5
+      },
+      "memnagar": {
+        "searches": 3,
+        "totalYield": 118,
+        "avgYield": 39.3
+      },
+      "vastrapur": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "jodhpur": {
+        "searches": 2,
+        "totalYield": 13,
+        "avgYield": 6.5
+      },
+      "nava naroda": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "jivraj park": {
+        "searches": 2,
+        "totalYield": 7,
+        "avgYield": 3.5
+      },
+      "chenpur": {
+        "searches": 3,
+        "totalYield": 130,
+        "avgYield": 43.3
+      },
+      "godrej garden city": {
+        "searches": 2,
+        "totalYield": 39,
+        "avgYield": 19.5
+      },
+      "hatkeshwar circle": {
+        "searches": 2,
+        "totalYield": 60,
+        "avgYield": 30
+      },
+      "gita mandir": {
+        "searches": 2,
+        "totalYield": 9,
+        "avgYield": 4.5
+      },
+      "telav": {
+        "searches": 3,
+        "totalYield": 111,
+        "avgYield": 37
+      },
+      "dalal colony": {
+        "searches": 2,
+        "totalYield": 23,
+        "avgYield": 11.5
+      },
+      "uttamnagar": {
+        "searches": 2,
+        "totalYield": 21,
+        "avgYield": 10.5
+      },
+      "rto circle": {
+        "searches": 2,
+        "totalYield": 23,
+        "avgYield": 11.5
+      },
+      "jamyatpura": {
+        "searches": 2,
+        "totalYield": 10,
+        "avgYield": 5
+      },
+      "nayan nagar payal park": {
+        "searches": 2,
+        "totalYield": 28,
+        "avgYield": 14
+      },
+      "payal park co-op society setelite": {
+        "searches": 2,
+        "totalYield": 6,
+        "avgYield": 3
+      },
+      "nita s home": {
+        "searches": 2,
+        "totalYield": 6,
+        "avgYield": 3
+      },
+      "sertha": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "amardeep flats": {
+        "searches": 2,
+        "totalYield": 1,
+        "avgYield": 0.5
+      },
+      "jaspur": {
+        "searches": 2,
+        "totalYield": 8,
+        "avgYield": 4
+      },
+      "galaxy 88 residency": {
+        "searches": 2,
+        "totalYield": 3,
+        "avgYield": 1.5
+      },
+      "hanspura": {
+        "searches": 2,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "piplaj": {
+        "searches": 2,
+        "totalYield": 10,
+        "avgYield": 5
+      },
+      "indraprasth apartment": {
+        "searches": 2,
+        "totalYield": 2,
+        "avgYield": 1
+      },
+      "heritage sky": {
+        "searches": 2,
+        "totalYield": 3,
+        "avgYield": 1.5
+      },
+      "simor": {
+        "searches": 2,
+        "totalYield": 4,
+        "avgYield": 2
+      }
+    },
+    "skin whitening cream": {
+      "satellite": {
+        "searches": 1,
+        "totalYield": 53,
+        "avgYield": 53
+      },
+      "bodakdev": {
+        "searches": 1,
+        "totalYield": 43,
+        "avgYield": 43
+      },
+      "navrangpura": {
+        "searches": 1,
+        "totalYield": 32,
+        "avgYield": 32
+      },
+      "ashram road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "maninagar": {
+        "searches": 1,
+        "totalYield": 37,
+        "avgYield": 37
+      },
+      "ellis bridge": {
+        "searches": 1,
+        "totalYield": 10,
+        "avgYield": 10
+      },
+      "usmanpura": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "makarba": {
+        "searches": 1,
+        "totalYield": 11,
+        "avgYield": 11
+      },
+      "jamalpur": {
+        "searches": 1,
+        "totalYield": 14,
+        "avgYield": 14
+      },
+      "kalupur": {
+        "searches": 1,
+        "totalYield": 7,
+        "avgYield": 7
+      },
+      "astodia": {
+        "searches": 1,
+        "totalYield": 15,
+        "avgYield": 15
+      },
+      "gurukul road": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      },
+      "gulbai tekra": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      },
+      "bapunagar": {
+        "searches": 1,
+        "totalYield": 16,
+        "avgYield": 16
+      },
+      "kankaria": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "prahlad nagar": {
+        "searches": 1,
+        "totalYield": 7,
+        "avgYield": 7
+      },
+      "paldi": {
+        "searches": 1,
+        "totalYield": 17,
+        "avgYield": 17
+      },
+      "nikol": {
+        "searches": 1,
+        "totalYield": 14,
+        "avgYield": 14
+      },
+      "naroda": {
+        "searches": 1,
+        "totalYield": 22,
+        "avgYield": 22
+      },
+      "vatva gidc": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "sanand road": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "rakhial": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "changodar gidc": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "kathwada gidc": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "naroda gidc": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "aslali": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "vastrapur": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "sg highway": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "odhav": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "narol": {
+        "searches": 1,
+        "totalYield": 10,
+        "avgYield": 10
+      },
+      "south bopal": {
+        "searches": 1,
+        "totalYield": 14,
+        "avgYield": 14
+      },
+      "thaltej": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      },
+      "chandkheda": {
+        "searches": 1,
+        "totalYield": 23,
+        "avgYield": 23
+      },
+      "motera": {
+        "searches": 1,
+        "totalYield": 14,
+        "avgYield": 14
+      },
+      "sabarmati": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "naranpura": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "ambawadi": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "shahibaug": {
+        "searches": 1,
+        "totalYield": 7,
+        "avgYield": 7
+      },
+      "ghatlodiya": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "memnagar": {
+        "searches": 1,
+        "totalYield": 13,
+        "avgYield": 13
+      },
+      "isanpur": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "ghodasar": {
+        "searches": 1,
+        "totalYield": 7,
+        "avgYield": 7
+      },
+      "vejalpur": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "jodhpur village": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "shilaj": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "chandlodia": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "dani limda": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "saraspur": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "gomtipur": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "amraiwadi": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "new ranip": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "lambha": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "c.g. road": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "bopal": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "gota": {
+        "searches": 1,
+        "totalYield": 15,
+        "avgYield": 15
+      },
+      "science city road": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "sindhu bhavan road": {
+        "searches": 1,
+        "totalYield": 7,
+        "avgYield": 7
+      },
+      "sola": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "gates of ahmedabad": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      },
+      "navarangpura": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "gandhinagar municipal corporation": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "rath yatra": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "dariyapur": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "aliabad, hunza": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "daily news and analysis": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "shastri nagar": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "2002 gujarat violence": {
+        "searches": 1,
+        "totalYield": 9,
+        "avgYield": 9
+      },
+      "mahasamund": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "khokhra": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "bhubaneswar bus rapid transit system": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "palghar railway station": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "bengaluru urban district": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "bhankrota": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "jignesh mevani": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "yesvantpur junction railway station": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "vallabhbhai patel": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "bombay presidency": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "salil shetty": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "bori bunder railway station": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "gujarat sultanate": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "damaji rao gaekwad": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "chittorgarh": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "kai po che!": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "ahmed shah's mosque": {
+        "searches": 1,
+        "totalYield": 2,
+        "avgYield": 2
+      },
+      "vithal v. kamat": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "vyanktesh vishnu dravid": {
+        "searches": 1,
+        "totalYield": 18,
+        "avgYield": 18
+      },
+      "kochi water metro": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "ranip": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "shela": {
+        "searches": 1,
+        "totalYield": 8,
+        "avgYield": 8
+      },
+      "chowk": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "agra": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "surat": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      }
+    }
+  },
+  "surat": {
+    "cosmetic product": {
+      "surat commercial zone": {
+        "searches": 1,
+        "totalYield": 54,
+        "avgYield": 54
+      },
+      "surat city center": {
+        "searches": 1,
+        "totalYield": 14,
+        "avgYield": 14
+      },
+      "surat industrial park": {
+        "searches": 1,
+        "totalYield": 25,
+        "avgYield": 25
+      },
+      "varachha": {
+        "searches": 1,
+        "totalYield": 51,
+        "avgYield": 51
+      },
+      "piplod": {
+        "searches": 1,
+        "totalYield": 44,
+        "avgYield": 44
+      },
+      "vesu": {
+        "searches": 1,
+        "totalYield": 13,
+        "avgYield": 13
+      },
+      "ring road": {
+        "searches": 1,
+        "totalYield": 33,
+        "avgYield": 33
+      },
+      "majura gate": {
+        "searches": 1,
+        "totalYield": 20,
+        "avgYield": 20
+      },
+      "citylight": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "nanpura": {
+        "searches": 1,
+        "totalYield": 17,
+        "avgYield": 17
+      },
+      "bhatar": {
+        "searches": 1,
+        "totalYield": 18,
+        "avgYield": 18
+      },
+      "begumpura": {
+        "searches": 1,
+        "totalYield": 11,
+        "avgYield": 11
+      },
+      "chowk bazaar": {
+        "searches": 1,
+        "totalYield": 7,
+        "avgYield": 7
+      },
+      "adajan": {
+        "searches": 1,
+        "totalYield": 28,
+        "avgYield": 28
+      },
+      "katargam": {
+        "searches": 1,
+        "totalYield": 39,
+        "avgYield": 39
+      },
+      "pandesara": {
+        "searches": 1,
+        "totalYield": 59,
+        "avgYield": 59
+      },
+      "sachin gidc": {
+        "searches": 1,
+        "totalYield": 33,
+        "avgYield": 33
+      },
+      "hazira": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "udhna": {
+        "searches": 1,
+        "totalYield": 8,
+        "avgYield": 8
+      },
+      "rander": {
+        "searches": 1,
+        "totalYield": 25,
+        "avgYield": 25
+      },
+      "althan": {
+        "searches": 1,
+        "totalYield": 18,
+        "avgYield": 18
+      },
+      "sarthana": {
+        "searches": 1,
+        "totalYield": 17,
+        "avgYield": 17
+      },
+      "mota varachha": {
+        "searches": 1,
+        "totalYield": 50,
+        "avgYield": 50
+      },
+      "amroli": {
+        "searches": 1,
+        "totalYield": 30,
+        "avgYield": 30
+      },
+      "jahangirpura": {
+        "searches": 1,
+        "totalYield": 21,
+        "avgYield": 21
+      },
+      "dindoli": {
+        "searches": 1,
+        "totalYield": 40,
+        "avgYield": 40
+      },
+      "punagam": {
+        "searches": 1,
+        "totalYield": 10,
+        "avgYield": 10
+      },
+      "bhestan": {
+        "searches": 1,
+        "totalYield": 13,
+        "avgYield": 13
+      },
+      "limbayat": {
+        "searches": 1,
+        "totalYield": 21,
+        "avgYield": 21
+      },
+      "kamrej": {
+        "searches": 1,
+        "totalYield": 41,
+        "avgYield": 41
+      },
+      "ghod dod road": {
+        "searches": 1,
+        "totalYield": 24,
+        "avgYield": 24
+      },
+      "athwa": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "pal": {
+        "searches": 1,
+        "totalYield": 5,
+        "avgYield": 5
+      },
+      "dumas road": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "vip road": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      }
+    }
+  },
+  "new york city": {
+    "natural diamond": {
+      "new york city commercial zone": {
+        "searches": 1,
+        "totalYield": 20,
+        "avgYield": 20
+      },
+      "new york city city center": {
+        "searches": 1,
+        "totalYield": 12,
+        "avgYield": 12
+      },
+      "new york city industrial park": {
+        "searches": 1,
+        "totalYield": 17,
+        "avgYield": 17
+      },
+      "diamond district (47th st)": {
+        "searches": 1,
+        "totalYield": 16,
+        "avgYield": 16
+      },
+      "midtown manhattan": {
+        "searches": 1,
+        "totalYield": 61,
+        "avgYield": 61
+      },
+      "flatiron district": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "tribeca": {
+        "searches": 1,
+        "totalYield": 4,
+        "avgYield": 4
+      },
+      "soho": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "financial district": {
+        "searches": 1,
+        "totalYield": 23,
+        "avgYield": 23
+      },
+      "fifth avenue": {
+        "searches": 1,
+        "totalYield": 16,
+        "avgYield": 16
+      },
+      "upper east side": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "dumbo brooklyn": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "madison avenue": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      }
+    },
+    "cvd diamond": {
+      "new york city commercial zone": {
+        "searches": 1,
+        "totalYield": 20,
+        "avgYield": 20
+      },
+      "new york city city center": {
+        "searches": 1,
+        "totalYield": 8,
+        "avgYield": 8
+      },
+      "new york city industrial park": {
+        "searches": 1,
+        "totalYield": 28,
+        "avgYield": 28
+      },
+      "diamond district (47th st)": {
+        "searches": 1,
+        "totalYield": 25,
+        "avgYield": 25
+      },
+      "midtown manhattan": {
+        "searches": 1,
+        "totalYield": 12,
+        "avgYield": 12
+      },
+      "flatiron district": {
+        "searches": 1,
+        "totalYield": 3,
+        "avgYield": 3
+      },
+      "tribeca": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "soho": {
+        "searches": 1,
+        "totalYield": 6,
+        "avgYield": 6
+      },
+      "financial district": {
+        "searches": 1,
+        "totalYield": 23,
+        "avgYield": 23
+      },
+      "fifth avenue": {
+        "searches": 1,
+        "totalYield": 1,
+        "avgYield": 1
+      },
+      "upper east side": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "dumbo brooklyn": {
+        "searches": 1,
+        "totalYield": 0,
+        "avgYield": 0
+      },
+      "madison avenue": {
+        "searches": 1,
+        "totalYield": 13,
+        "avgYield": 13
+      }
+    }
+  }
+}

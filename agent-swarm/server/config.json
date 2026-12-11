@@ -1,0 +1,33 @@
+{
+  "localityBatchSize": 3,
+  "maxWorkers": 2,
+  "retryCount": 3,
+  "cacheTTLHours": 168,
+  "enrichmentEnabled": true,
+  "coverageThresholdYield": 2,
+  "scrollSafetyLimit": 35,
+  "rankingWeights": {
+    "centrality": 0.25,
+    "commercialDensity": 0.35,
+    "historicalYield": 0.30,
+    "searchImportance": 0.10
+  },
+  "circuitBreaker": {
+    "failureThreshold": 3,
+    "resetTimeoutMs": 60000
+  },
+  "proxy": {
+    "enabled": false,
+    "cooldownMs": 1800000,
+    "maxFailuresBeforeCooldown": 3,
+    "maxRetries": 3,
+    "pool": [
+      {
+        "host": "127.0.0.1",
+        "port": "8080",
+        "username": "",
+        "password": ""
+      }
+    ]
+  }
+}

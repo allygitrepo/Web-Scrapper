@@ -1,0 +1,5 @@
+/* Clear default Vite styling to let App.css take full layout control */
+body {
+  margin: 0;
+  padding: 0;
+}
